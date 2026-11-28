@@ -77,3 +77,9 @@ This repo includes support for view coherent data augmentation, which applies af
 
 ### Pre-trained models
 You can download the checkpoints at this [link](https://1drv.ms/u/s!AtzsQybTubHfhNRDo-mUXOWPd3Di4Q?e=monHmQ).
+
+## License
+
+Original MVDeTr source code is available under the [MIT License](LICENSE).
+Bundled third-party code and assets remain subject to their upstream terms.
+See [third-party notices](THIRD_PARTY_NOTICES.md) for scope and attribution.
